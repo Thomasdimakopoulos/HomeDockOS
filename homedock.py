@@ -224,6 +224,8 @@ if __name__ == "__main__":
                 if run_port == 443:
                     from pymodules.hd_HTTPRedirector import start_http_redirect_server
 
+import utils.transport
+import utils.session
                     redirect_app, redirect_config = start_http_redirect_server()
 
             async def homedock_www_asgi(scope, receive, send):
